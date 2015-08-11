@@ -32,7 +32,11 @@ The page header is a clear way for the user to identify the current page being v
 
 ## Product Thumbnail View Buttons
 
-We offer two product thumbnail views, which can be alternated between using these two buttons.
+We offer two product thumbnail views - gallery and list view - which can be alternated between using these two buttons. Information on the two layouts is below.
+
+## Product Thumbnails/Listings
+
+The product thumbnails consist of the necessary information for each product. We have two unique views:
 
 ### Gallery View
 
