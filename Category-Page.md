@@ -1,6 +1,6 @@
 # Category Page
 
-![]()
+![](http://design.neto.com.au/assets/uploads/category_page.jpg)
 
 ## Filter Products
 
