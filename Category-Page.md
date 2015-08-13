@@ -18,7 +18,15 @@ Product filters provide the ability to narrow down your searches, using the foll
 
 Filters naturally stack, which means you can use multiple filters at the same time (for example filtering by a category, and also a brand).
 
-The filters that display are directly related to the products on the category page being viwed. For example, if the category being viewed doesn't contain any items associated with the brand "Apple", then that brand won't appear as a filter option.
+The filters that display are directly related to the products on the category page being viewed. For example, if the category being viewed doesn't contain any items associated with the brand "Apple", then that brand won't appear as a filter option.
+
+## Category Menu
+
+A full category menu is available for the user to find other products if they wish. When hovering over a top-level category, sub-categories will appear as a fly-out menu. Similarly, when hovering over sub-categories, sub-sub-categories will also be presented.
+
+## Information Menu
+
+Some useful utility links are offered to the customer so that they can easily have any pressing questions answered.
 
 ## Breadcrumb
 
