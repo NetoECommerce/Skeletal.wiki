@@ -2,6 +2,10 @@
 
 ![](http://design.neto.com.au/assets/uploads/checkout_page.jpg)
 
+## Page Overview
+
+The checkout page is where you enter the necessary personal and payment information in order to complete the order.
+
 ## Page Header
 
 The page header is a clear way for the user to identify the current page being viewed.
