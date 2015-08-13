@@ -2,6 +2,10 @@
 
 ![](http://design.neto.com.au/assets/uploads/product_page.jpg)
 
+## Page Overview
+
+The product page provides in-depth information on the item, offering the ability to choose a variation and add the item to your shopping cart, in addition to a number of other functions.
+
 ## Breadcrumb
 
 The breadcrumb is a quick and easy way to identify where you are in the website's structure, in relation to the home page. For example, if viewing a product, the following will show:
