@@ -2,6 +2,10 @@
 
 ![](http://design.neto.com.au/assets/uploads/category_page.jpg)
 
+## Page Overview
+
+The category page provides a list of all items that belong to the category being viewed, which the customer can click on to see more detailed information. Filter options are also provided, which are a useful navigation  tool to narrow your search.
+
 ## Filter Products
 
 Product filters provide the ability to narrow down your searches, using the following options:
