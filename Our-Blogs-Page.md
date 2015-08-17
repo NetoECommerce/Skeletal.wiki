@@ -28,4 +28,4 @@ In order to speed up page load times, we split the blogs into different pages, w
 
 ## Comment Section
 
-Comments can be left on the blog page itself by the user, which must be approved by the site owner before being shown on the page (to prevent spam).
+Comments can be left on the blog page itself by the user, which must be approved by the site owner before being shown on the page (to prevent spam). By default, you must be registered and logged into an account in order to leave a comment, but this can be edited in the cpanel if required.
