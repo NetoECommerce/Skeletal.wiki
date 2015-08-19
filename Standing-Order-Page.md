@@ -4,7 +4,7 @@
 
 ## Page Overview
 
-This page offers a full breakdown of information for the standing order, including options to stop, change addresses, or change delivery and payment methods.
+This page offers a full breakdown of information for the standing order, including options to stop, change addresses, or edit delivery and payment methods.
 
 ## Order Billing Information
 
