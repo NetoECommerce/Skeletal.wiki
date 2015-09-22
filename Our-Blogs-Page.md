@@ -10,10 +10,6 @@ In order for the page to list out the blogs correctly, each unique blog must be 
 
 ![](http://design.neto.com.au/assets/uploads/blogs_hierarchy.png)
 
-## Page Header
-
-The page header is a clear way for the user to identify the current page being viewed.
-
 ## Description Text & Images
 
 A brief description of the page can be entered here, in addition to two right-aligned images.
