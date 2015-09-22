@@ -6,10 +6,6 @@
 
 This page allows you to see an overview of an order's status, including the ability to track each unique item.
 
-## Page Header
-
-The page header is a clear way for the user to identify the current page being viewed.
-
 ## Status
 
 This shows the current status of the order, for example "new", "dispatched", or "on hold".
