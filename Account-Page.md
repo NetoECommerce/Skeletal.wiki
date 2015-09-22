@@ -6,16 +6,6 @@
 
 The account section allows a customer to manage all of their personal and order information.
 
-## Breadcrumb
-
-The breadcrumb is a quick and easy way to identify where you are in the website's structure, in relation to the home page. For example, when viewing the account page, the following will show:
-
-` Home / My Account `
-
-## Page Header
-
-The page header is a clear way for the user to identify the current page being viewed.
-
 ## Welcome Message & Logout Link
 
 The welcome text provides assurance to the customer that they're logged into the correct account, in addition to providing a way to log out of the account.
