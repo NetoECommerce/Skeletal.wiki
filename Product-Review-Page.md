@@ -8,10 +8,6 @@ Products can be reviewed by clicking on the "reviews" tab on the product page, a
 
 ![](http://design.neto.com.au/assets/uploads/leave_review.png)
 
-## Page Header
-
-The page header is a clear way for the user to identify the current page being viewed.
-
 ## Page Description
 
 The description helps to convince the customer that they're helping to improve the website's products and services.
