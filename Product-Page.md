@@ -6,12 +6,6 @@
 
 The product page provides in-depth information on the item, offering the ability to choose a variation and add the item to your shopping cart, in addition to a number of other functions.
 
-## Breadcrumb
-
-The breadcrumb is a quick and easy way to identify where you are in the website's structure, in relation to the home page. For example, if viewing a product, the following will show:
-
-` Home / Category One / Product Name `
-
 ## Product Images
 
 The main product image allows the user to see exactly what they're buying, with the ability to zoom into the image when hovering their mouse over it.
