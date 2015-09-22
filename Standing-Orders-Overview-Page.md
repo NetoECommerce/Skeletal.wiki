@@ -8,10 +8,6 @@ This page provides a full list of any standing orders that the customer currentl
 
 If you'd like to use standing orders on a Neto website, please [contact our support team](mailto:support@neto.com.au) for more information on the costs involved in setting this up.
 
-## Page Header
-
-The page header is a clear way for the user to identify the current page being viewed.
-
 ## Search Field
 
 The search field allows you to search for your standing orders using an order ID, invoice number, or purchase order number, with the additional option to filter by status (active, or inactive).
