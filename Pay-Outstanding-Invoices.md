@@ -6,14 +6,6 @@
 
 This page allows a registered user to pay any invoices and/or orders attached to their account. They are able to see their existing balance, a list of their unpaid orders and use the Payment Processor, allowing the user to pay their outstanding balance here. This page is accessed by going into "My Account" --> "Pay Outstanding Orders and Invoices".
 
-## Breadcrumb
-
-The breadcrumb is a quick and easy way to identify where you are in the website's structure, in relation to the home page. For example, on this page it will show like this:
-
-` Home / My Account / Pay Outstanding Orders and Invoices `
-
-By clicking on My Account, it will take the user back to the Account Summary screen.
-
 ##My Account Details
 
 ###My Payment Terms
