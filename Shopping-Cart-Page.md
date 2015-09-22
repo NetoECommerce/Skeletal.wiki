@@ -6,10 +6,6 @@
 
 The shopping cart page provides an overview of all items that are currently in your shopping cart, in addition to being able to edit the items and see a summary of costs.
 
-## Page Header
-
-The page header is a clear way for the user to identify the current page being viewed.
-
 ## "Create Quote From Cart" Button
 
 This button allows the user to create a quote, rather than actually paying for the goods. The quote goes through to the cpanel and can be reviewed by yourselves before deciding whether to complete the order.
