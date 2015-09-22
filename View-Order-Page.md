@@ -6,10 +6,6 @@
 
 This page displays the full invoice for the order, in addition to being able to print, and pay the order amount.
 
-## Page Header
-
-The page header is a clear way for the user to identify the current page being viewed.
-
 ## "Print Order/Invoice" Button
 
 You can print the full invoice using this button, with the browser's printing function opening when clicking.
