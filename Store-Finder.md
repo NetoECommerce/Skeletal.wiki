@@ -4,7 +4,7 @@
 
 ## Page Overview
 
-This page provides a way for customer's to find either stores or stockists that the business owner has uploaded into their cpanel.
+This page provides a way for customers to find either stores or stockists that the business owner has uploaded into their cpanel.
 
 ## Store Thumbnail
 
