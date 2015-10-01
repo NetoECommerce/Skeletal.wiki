@@ -52,10 +52,6 @@ This takes you to the resolution centre, where the customer can manage any dispu
 
 This button takes you to a page where you're presented with a full list of items that you've ordered in the past, allowing you to easily add them to cart.
 
-## Reward Points
-
-***Check https://mybangingstore.neto.com.au/_cpanel?item=customer&page=view&id=sample tomorrow***
-
 ## My Orders
 
 An overview of your last 10 orders are presented in this section, showing the following useful information about each order. The coloured label in the top right shows the order status, for example "new", "on hold", or "dispatched". "Date due" is when the invoice for the order is due to be paid.
