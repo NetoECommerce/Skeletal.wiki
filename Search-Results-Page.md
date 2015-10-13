@@ -1,6 +1,6 @@
 # Search Results Page
 
-![](http://design.neto.com.au/assets/uploads/search_results_page.jpg)
+![](https://design.neto.com.au/assets/images/Documentation%20-%20Search%20Results%20Issue.png)
 
 ## Page Overview
 
