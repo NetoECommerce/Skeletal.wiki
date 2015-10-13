@@ -1,5 +1,3 @@
-# Account Page
-
 ![](http://design.neto.com.au/assets/uploads/account_page.jpg)
 
 ## Page Summary
